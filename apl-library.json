@@ -1,0 +1,20 @@
+{
+  "name": "ldfparser",
+  "package": "ldfparser",
+  "version": "1.0.0",
+  "title": "مكتبة ldfparser — مكتبة ldfparser للغة APL للغة APL",
+  "description": "مكتبة ldfparser للغة APL. كلمات عربية للغة APL تلف حزمة ldfparser.",
+  "entry": "ldfparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ldfparser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ldfparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ldfparser"
+}
