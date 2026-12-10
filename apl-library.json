@@ -3,7 +3,7 @@
  "package": "ldfparser",
  "version": "1.0.0",
  "title": "مكتبة ldfparser للغة APL",
- "description": "مكتبة ldfparser للغة APL. كلمات عربية للغة APL تلف حزمة ldfparser.",
+ "description": "تحليل ملفات وصف شبكات LIN بأسماء عربية: القراءة والتحويل إلى قاموس.",
  "entry": "ldfparser_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
